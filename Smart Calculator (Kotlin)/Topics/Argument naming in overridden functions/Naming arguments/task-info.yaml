@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Do not use named arguments at all
+  - text: Use meaningful names that reflect the purpose of the argument
+  - text: Use the shortest possible names
+  - text: Use names that reflect only the type of the argument
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/28893#comment
+status: Solved
+record: -1
+local_check: false

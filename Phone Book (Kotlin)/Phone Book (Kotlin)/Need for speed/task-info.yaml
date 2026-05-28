@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/phonebook/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/PhoneBookTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/7750#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 06 Apr 2025 17:29:30 UTC"
+record: 3

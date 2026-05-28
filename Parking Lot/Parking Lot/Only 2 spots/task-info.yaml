@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/parking/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/ParkingTest.kt
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/6598#comment
+status: Failed
+feedback:
+  message: Compilation Failed
+  time: "Mon, 03 Feb 2025 20:38:36 UTC"
+record: -1

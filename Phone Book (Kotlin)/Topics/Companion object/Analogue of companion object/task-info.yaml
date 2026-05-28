@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Singleton
+  - text: Object
+  - text: Abstract class
+  - text: Nested object
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/20601#comment
+status: Solved
+record: -1
+local_check: false

@@ -1,0 +1,110 @@
+<div class="step-text">
+<p>In our interconnected digital world, ensuring the privacy and integrity of our communications is of utmost importance. Whether it's securing personal messages, financial transactions, or protecting sensitive data transfers, encryption plays a crucial role. This topic delves into the significance of communication security, with a particular focus on the advantages of asymmetric encryption using public and private keys. The Digital Signature Algorithm (DSA) will be highlighted as a prominent example, followed by an exploration of the security libraries available in the Kotlin ecosystem.</p>
+<h5 id="information-security-and-encryption">Information security and encryption</h5>
+<p>The protection of sensitive information from unauthorized access, interception, and tampering is a cornerstone of communication security. Its primary goal is to restrict access to authorized individuals and ensure the integrity and confidentiality of transmitted data. The absence of adequate security measures can lead to privacy breaches, financial losses, and reputational damage. Encryption techniques are a valuable tool in safeguarding communications, as they preserve the authenticity, integrity, and confidentiality of the data.</p>
+<p>To protect our information, we can use encryption techniques. We distinguish two kinds of techniques:</p>
+<ul><li><p><a href="https://en.wikipedia.org/wiki/Public-key_cryptography" rel="noopener noreferrer nofollow" target="_blank">Asymmetric encryption</a>, also known as public-key encryption, involves the use of two different keys: a public key and a private key. The public key is freely distributed, while the private one is kept secret. The sender encrypts the data using the recipient's public key, and the recipient decrypts it using their private key. Asymmetric encryption provides a secure method for key exchange and digital signatures, but it is computationally more expensive than symmetric encryption.</p></li><li><p><a href="https://en.wikipedia.org/wiki/Symmetric-key_algorithm" rel="noopener noreferrer nofollow" target="_blank">Symmetric encryption</a>, also known as secret-key encryption, employs a single key for both encryption and decryption. The same key is used by both the sender and the recipient, making it faster and more efficient than asymmetric encryption. However, the key exchange process in symmetric encryption requires a secure channel to prevent unauthorized access.</p></li></ul>
+<h5 id="digital-signature-with-dsa">Digital signature with DSA</h5>
+<p>Digital signature is a form of technology used to verify the authenticity of digital messages or documents. It is a mathematical scheme for demonstrating the authenticity of a digital message or document. A valid digital signature gives the recipient reason to believe that the message was created by a known sender, such that the sender cannot deny having sent the message (authentication and non-repudiation) and that the message was not altered in transit (integrity).</p>
+<p>Digital signatures are commonly used in software distribution, financial transactions, and in other cases where it is important to detect forgery or tampering.</p>
+<p>We need digital signatures for several reasons:</p>
+<ol><li><p>Authentication: Digital signatures authenticate the source of the message or document, confirming that it comes from a specific sender.</p></li><li><p>Non-repudiation: The sender cannot deny the authenticity of the message or document they have sent, as the digital signature is unique to them and the specific document.</p></li><li><p>Integrity: Digital signatures ensure that the message or document has not been altered during transmission. If any changes are made, the signature will not match, indicating that the message or document has been tampered with.</p></li><li><p>Trust and efficiency: Digital signatures provide a level of trust and efficiency that paper-based signatures cannot. They can be easily verified, cannot be forged, and can be automatically time-stamped.</p></li><li><p>Legal validity: In many jurisdictions, digital signatures have the same legal standing as physical signatures, making them essential in the digital world for legal documents and transactions.</p></li></ol>
+<p>In the realm of digital signatures, such as those employed in the Digital Signature Algorithm (DSA), the process is somewhat reversed compared to RSA encryption. In <a href="https://es.wikipedia.org/wiki/DSA" rel="noopener noreferrer nofollow" target="_blank">DSA</a>, the signing process uses the private key, and the verification process uses the corresponding public key. The private key, which is kept secret by the owner, is used to generate a unique signature for a given piece of data or message. This signature can then be shared along with the original message. The recipient, or any third party, can then use the sender's public key to verify the authenticity of the signature. If the signature checks out, it confirms that the message has not been tampered with in transit and that it indeed originates from the holder of the private key. This way, DSA provides both data integrity and sender authenticity.</p>
+<p>Advantages of DSA:</p>
+<ul><li><p>Secure digital signatures: DSA allows the creation of digital signatures, ensuring data integrity and authenticity.</p></li><li><p>Efficient key generation: DSA has an efficient key generation process, which makes it faster than other public-key algorithms, like RSA. </p></li></ul>
+<p>Limitations of DSA:</p>
+<ul><li><p>Signature verification: The process of verifying DSA signatures is slower compared to other algorithms, like RSA.</p></li><li><p>Encryption limitations: DSA is not designed for encryption or key exchange. It is primarily used for digital signatures. In DSA, the security of the algorithm relies on the difficulty of solving the discrete logarithm problem. Using a high key length in DSA is important for improving security. A larger key size means greater complexity, making it harder for attackers to solve the discrete logarithm problem. This increases the computational complexity required to break the encryption and protects sensitive information in the long term.</p></li></ul>
+<p>Additionally, it complies with security standards, defends against technological advancements, and provides an additional defense against quantum computing. In summary, a high key length in DSA ensures a higher level of security and protection for encrypted data. The current recommended key size for DSA is 2048 bits or higher. Many organizations and security standards recommend using key lengths of 3072 or 4096 bits for stronger security. Using longer key lengths provides an increased level of protection against potential attacks and ensures the confidentiality and integrity of encrypted data.</p>
+<h5 id="dsa-in-kotlin">DSA in Kotlin</h5>
+<p>The Kotlin ecosystem provides libraries for implementing asymmetric encryption using the DSA algorithm. The <code class="language-kotlin">java.security</code> package in Kotlin and the <code class="language-kotlin">javax.crypto</code> package in Kotlin offer a wide range of cryptographic functionalities, including encryption, decryption, digital signatures, and key management. These libraries provide developers with the necessary tools to implement secure communication protocols and protect sensitive data.</p>
+<p>Here is an example of how to generate a digital signature using DSA in Kotlin:</p>
+<pre><code class="language-kotlin">import java.security.KeyPairGenerator
+import java.security.Signature
+import java.util.Base64
+
+fun generateKeyPair(): KeyPair {
+    val keyPairGenerator = KeyPairGenerator.getInstance("DSA")
+    keyPairGenerator.initialize(2048)
+    return keyPairGenerator.generateKeyPair()
+}
+
+fun signData(data: ByteArray, privateKey: PrivateKey): ByteArray {
+    val signature = Signature.getInstance("SHA256withDSA")
+    signature.initSign(privateKey)
+    signature.update(data)
+    return signature.sign()
+}
+
+fun verifySignature(data: ByteArray, signatureBytes: ByteArray, publicKey: PublicKey): Boolean {
+    val signature = Signature.getInstance("SHA256withDSA")
+    signature.initVerify(publicKey)
+    signature.update(data)
+    return signature.verify(signatureBytes)
+}
+
+fun main() {
+    val keyPair = generateKeyPair()
+
+    val data = "Hello, World!".toByteArray()
+    val signatureBytes = signData(data, keyPair.private)
+
+    val signature = Base64.getEncoder().encodeToString(signatureBytes)
+    println("Signature: $signature")
+
+    val isVerified = verifySignature(data, signatureBytes, keyPair.public)
+    println("Signature Verified: $isVerified")
+}</code></pre>
+<pre><code class="language-no-highlight">Signature: MDwCHFcxCczH7OxiBMsZYkhX4i2KUEzmcFnYEOjk43oCHE+vVY3x616u6riRhG4xmkiz3EaKIDAZh3/KaE0=
+Signature Verified: true</code></pre>
+<p>In this example, we first generate a key pair using the <code class="language-kotlin">generateKeyPair</code> function. The <code class="language-kotlin">KeyPairGenerator</code> class is used to generate a pair of public and private keys. We initialize it with a key size of 2048 bits.</p>
+<p>The <code class="language-kotlin">signData</code> function takes a data byte array and the private key as input parameters. It creates a <code class="language-kotlin">Signature</code> instance with the "SHA256withDSA" algorithm, initializes the signature with the private key, and updates the signature with the data. The data is then signed using <code class="language-kotlin">sign</code> and returned as a byte array.</p>
+<p>The <code class="language-kotlin">verifySignature</code> function takes the data, the signature as a byte array, and the public key as input parameters. It creates a <code class="language-kotlin">Signature</code> instance with the "SHA256withDSA" algorithm, initializes the signature with the public key, updates the signature with the data, and verifies the signature using <code class="language-kotlin">verify</code>.</p>
+<p>In the <code class="language-kotlin">main</code> function, we generate a key pair, sign the original data using the private key, and then verify the signature using the public key. The signature and the verification result are printed to the console.</p>
+<p>The following example illustrates how to use DSA to sign and verify a file.</p>
+<pre><code class="language-kotlin">import java.security.KeyPairGenerator
+import java.security.KeyPair
+import java.nio.file.Files
+import java.nio.file.Paths
+import java.security.PrivateKey
+import java.security.Signature
+import java.security.PublicKey
+
+fun generateDSAKeyPair(): KeyPair {
+    val keyGen = KeyPairGenerator.getInstance("DSA")
+    keyGen.initialize(1024)
+    return keyGen.generateKeyPair()
+}
+
+fun signFile(filePath: String, privateKey: PrivateKey): ByteArray {
+    val signature = Signature.getInstance("SHA1withDSA")
+    signature.initSign(privateKey)
+
+    val fileBytes = Files.readAllBytes(Paths.get(filePath))
+    signature.update(fileBytes)
+
+    return signature.sign()
+}
+
+fun verifySignature(filePath: String, publicKey: PublicKey, signatureBytes: ByteArray): Boolean {
+    val signature = Signature.getInstance("SHA1withDSA")
+    signature.initVerify(publicKey)
+
+    val fileBytes = Files.readAllBytes(Paths.get(filePath))
+    signature.update(fileBytes)
+
+    return signature.verify(signatureBytes)
+}
+
+fun main() {
+    val keyPair = generateDSAKeyPair()
+
+    val filePath = "path/to/your/file"
+    val signature = signFile(filePath, keyPair.private)
+
+    val isVerified = verifySignature(filePath, keyPair.public, signature)
+    println("La firma es ${if (isVerified) "Succes!" else "Failure! :("}")
+}</code></pre>
+<p>To expedite the process of signing a file, a manifest or hash of the file is often used. The process involves creating a unique digital fingerprint, or "hash", of the file's content. This hash is significantly smaller in size than the original file, which makes it much quicker and more efficient to process. The hash is then signed with a private key, creating a digital signature. This digital signature can be verified by anyone with the corresponding public key, ensuring the integrity and authenticity of the file. If even a single byte of the file changes, the hash will also change, indicating that the file has been altered.</p>
+<h5 id="conclusion">Conclusion</h5>
+<p>In the modern digital era, the assurance of secure communication is a critical necessity. Digital Signature Algorithms (DSA) are instrumental in safeguarding sensitive information. Contrary to symmetric encryption, DSA offers benefits in key management, efficiency, and performance. Developers working with Kotlin can take advantage of the powerful tools available in the JVM ecosystem, such as java.security and javax.crypto libraries, to establish secure communication protocols. By integrating digital signature techniques and utilizing these libraries, we can effectively protect the authenticity and integrity of our communications, significantly mitigating the risks of unauthorized access and data breaches. Now, let's put your knowledge to the test with some tasks. Are you prepared?</p>
+</div>

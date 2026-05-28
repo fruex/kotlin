@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Lines should always be exactly 80 characters each.
+  - text: "Lines can be of any length, and there are no restrictions."
+  - text: Lines must not exceed 100 characters each.
+  - text: Lines must not exceed 76 characters each.
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/35279#comment
+status: Solved
+record: -1
+local_check: false

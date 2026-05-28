@@ -1,0 +1,13 @@
+type: code
+custom_name: The secret is inside the spell?
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/23342#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Fri, 07 Feb 2025 07:26:51 UTC"
+record: -1
+submission_language: kotlin

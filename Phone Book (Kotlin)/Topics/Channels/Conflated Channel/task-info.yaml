@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: It stores all the data
+  - text: It suspends the send operation
+  - text: "It always holds the most recently sent data, discarding any previous data\
+    \ if it hasn't been received yet"
+  - text: It crashes the program
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/44483#comment
+status: Solved
+record: -1
+local_check: false

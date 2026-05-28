@@ -1,0 +1,19 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: ==
+  - text: '&lt;&lt;'
+  - text: '&gt;'
+  - text: '!='
+  - text: '&gt;&gt;&gt;'
+  - text: =
+  - text: '&lt;='
+  - text: '&lt;&gt;'
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/4529#comment
+status: Solved
+record: -1
+local_check: false

@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: 5 4 3 2 1
+  - text: 6 5 4 3 2
+  - text: 6 5 4 3
+  - text: 5 4 3 2
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/4661#comment
+status: Solved
+record: -1
+custom_name: What does the code print?
+local_check: false

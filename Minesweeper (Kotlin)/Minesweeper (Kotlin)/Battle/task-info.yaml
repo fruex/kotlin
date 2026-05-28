@@ -1,0 +1,15 @@
+type: edu
+custom_name: Battle!
+files:
+  - name: src/minesweeper/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/MinesweeperTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/7690#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 25 Jan 2025 08:59:58 UTC"
+record: 5

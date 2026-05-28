@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/ContactsTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/20388#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sat, 15 Feb 2025 20:26:01 UTC"
+record: 4

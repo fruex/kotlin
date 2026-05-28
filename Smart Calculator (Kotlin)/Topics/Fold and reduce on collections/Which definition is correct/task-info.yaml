@@ -1,0 +1,18 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Returns the result of a calculation using the index
+  - text: Returns the calculation from right to left using index as the initial value
+      of the accumulator
+  - text: Returns a collection with index value and intermediate accumulator
+  - text: Takes the element index as a parameter and performs the action with the accumulator
+      and the elements from right to left.
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/23338#comment
+status: Solved
+record: -1
+custom_name: Which definition is correct?
+local_check: false

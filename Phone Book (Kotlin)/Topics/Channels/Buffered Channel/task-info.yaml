@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: It suspends the send operation until there's more space
+  - text: It crashes the program
+  - text: It discards the newest data
+  - text: It discards the oldest data
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/44481#comment
+status: Solved
+record: -1
+local_check: false

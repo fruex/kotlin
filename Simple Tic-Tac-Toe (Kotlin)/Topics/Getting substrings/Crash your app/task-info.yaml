@@ -1,0 +1,22 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: 1
+  - text: 2
+  - text: 3
+  - text: 4
+  - text: 5
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/8537#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Mon, 20 Jan 2025 08:33:32 UTC"
+record: -1
+selected_options:
+  - 2
+  - 4
+local_check: false

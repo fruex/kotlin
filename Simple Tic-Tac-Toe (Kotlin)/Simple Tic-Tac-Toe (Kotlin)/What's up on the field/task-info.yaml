@@ -1,0 +1,15 @@
+type: edu
+custom_name: What's up on the field?
+files:
+  - name: src/tictactoe/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/TicTacToeTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/10477#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 20 Jan 2025 09:09:21 UTC"
+record: 3

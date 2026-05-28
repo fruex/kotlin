@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: "windowed(3, 1, true)"
+  - text: "windowed(3, true)"
+  - text: "windowed(3, 1)"
+  - text: windowed(3)
+  - text: "windowed(3, partialWindows=true)"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/24372#comment
+status: Solved
+record: -1
+local_check: false

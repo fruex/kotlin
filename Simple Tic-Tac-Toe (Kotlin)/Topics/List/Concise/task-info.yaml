@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: '&lt;index&gt;'
+  - text: "[index]"
+  - text: "{index}"
+  - text: g(index)
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/10735#comment
+status: Solved
+record: -1
+local_check: false

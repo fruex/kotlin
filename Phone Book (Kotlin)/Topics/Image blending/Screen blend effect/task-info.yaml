@@ -1,0 +1,14 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: darker
+  - text: can't tell
+  - text: lighter
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/17592#comment
+status: Solved
+record: -1
+local_check: false

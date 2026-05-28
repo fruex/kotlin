@@ -1,0 +1,21 @@
+type: string
+files:
+  - name: answer.txt
+    visible: true
+    placeholders:
+      - offset: 0
+        length: 32
+        placeholder_text: type your solution here
+        initial_state:
+          length: 32
+          offset: 0
+        initialized_from_dependency: false
+        selected: true
+        status: Solved
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/8538#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Sun, 19 Jan 2025 19:01:16 UTC"
+record: -1

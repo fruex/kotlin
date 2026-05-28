@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: To simplify the code
+  - text: To improve performance
+  - text: To improve safety
+  - text: To maintain compatibility with function calls that use named arguments
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/28892#comment
+status: Solved
+record: -1
+local_check: false

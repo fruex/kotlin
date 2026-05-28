@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Depends on the buffer size
+  - text: None
+  - text: Unlimited
+  - text: One
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/44482#comment
+status: Solved
+record: -1
+local_check: false

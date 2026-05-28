@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: aHR0cHM6Ly9zcHJpbmcuaW8vcHJvamVjdHMvc3ByaW5nLWNsb3Vk
+  - text: aHR0cHM6Ly9hd3MuYW1hem9uLmNvbS8=
+  - text: aHR0cHM6Ly9rYWZrYS5hcGFjaGUub3JnLw==
+  - text: aHR0cHM6Ly9jYW1lbC5hcGFjaGUub3JnLw==
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/35281#comment
+status: Solved
+record: -1
+local_check: false

@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: none of these
+  - text: "0, 1"
+  - text: "no, yes"
+  - text: "false, true"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/4516#comment
+status: Solved
+record: -1
+local_check: false

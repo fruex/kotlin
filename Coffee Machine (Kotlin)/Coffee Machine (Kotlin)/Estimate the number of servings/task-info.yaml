@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/machine/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/CoffeeMachineTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/5661#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Tue, 21 Jan 2025 19:33:28 UTC"
+record: 3

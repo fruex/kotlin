@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: any direction
+  - text: only the verical direction
+  - text: only the horizontal and the vertical directions
+  - text: only the horizontal direction
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/17594#comment
+status: Solved
+record: -1
+local_check: false

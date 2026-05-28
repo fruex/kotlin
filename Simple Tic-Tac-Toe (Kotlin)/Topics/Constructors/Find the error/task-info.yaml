@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Letter
+  - text: Room
+  - text: Country
+  - text: "None: all are correct"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/10874#comment
+status: Solved
+record: -1
+local_check: false

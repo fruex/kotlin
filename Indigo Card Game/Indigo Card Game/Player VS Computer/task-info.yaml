@@ -1,0 +1,11 @@
+type: edu
+files:
+  - name: src/indigo/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/IndigoCardGameTest.kt
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/16512#comment
+status: Solved
+record: 4

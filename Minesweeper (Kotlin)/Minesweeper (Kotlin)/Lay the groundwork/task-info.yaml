@@ -1,0 +1,23 @@
+type: edu
+files:
+  - name: src/minesweeper/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/MinesweeperTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/7686#comment
+status: Failed
+feedback:
+  message: |-
+    Error in test #1
+
+    Program ran out of input. You tried to read more than expected.
+
+    Please find below the output of your program during this failed test.
+
+    ---
+
+    How many mines do you want on the field?
+  time: "Thu, 23 Jan 2025 19:36:58 UTC"
+record: 1

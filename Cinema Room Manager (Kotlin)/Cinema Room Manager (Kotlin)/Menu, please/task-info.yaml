@@ -1,0 +1,16 @@
+type: remote_edu
+custom_name: "Menu, please!"
+files:
+  - name: src/cinema/Cinema.kt
+    visible: true
+    learner_created: false
+  - name: test/CinemaTests.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/50561#comment
+check_profile: hyperskill_java
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Thu, 23 Jan 2025 10:19:43 UTC"
+record: 4

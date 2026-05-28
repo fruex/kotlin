@@ -1,0 +1,19 @@
+type: matching
+captions:
+  - groupingBy()
+  - groupBy()
+options:
+  - Returns a grouping instance so that you can apply operations to all groups in a
+    lazy way
+  - Groups elements into a Map by the key;  the value field has all the corresponding
+    elements of the collection
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/23347#comment
+status: Solved
+record: -1
+ordering:
+  - 0
+  - 1

@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: a mechanism for sorting a collection
+  - text: an element of an ordered collection
+  - text: a universal mechanism for iterating over collections
+  - text: a type of collection
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/20798#comment
+status: Solved
+record: -1
+custom_name: What is an iterator?
+local_check: false

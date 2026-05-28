@@ -1,0 +1,21 @@
+type: edu
+files:
+  - name: src/machine/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/CoffeeMachineTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/5659#comment
+status: Failed
+feedback:
+  message: "Exception in test #1\n\njava.lang.NumberFormatException: For input string:\
+    \ &quot;&quot;\n\tat java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)\n\
+    \tat java.base/java.lang.Integer.parseInt(Integer.java:672)\n\tat java.base/java.lang.Integer.parseInt(Integer.java:778)\n\
+    \tat machine.MainKt.getInput(Main.kt:28)\n\tat machine.MainKt.main(Main.kt:8)\n\
+    \tat machine.MainKt.main(Main.kt)\n\nPlease find below the output of your program\
+    \ during this failed test.\nNote that the &#39;&gt;&#39; character indicates the\
+    \ beginning of the input line.\n\n---\n\nWrite how many cups of coffee you will\
+    \ need:\n&gt;"
+  time: "Tue, 21 Jan 2025 15:34:43 UTC"
+record: 1

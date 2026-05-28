@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "true"
+  - text: 1
+  - text: 0
+  - text: "false"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/4526#comment
+status: Solved
+record: -1
+custom_name: What is the result?
+local_check: false

@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Add parameters to coroutines
+  - text: Allow joining two or more coroutines together
+  - text: Bridge the gap between regular and suspending functions
+  - text: Wait for coroutines to do the job and finish
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/13750#comment
+status: Solved
+record: -1
+local_check: false

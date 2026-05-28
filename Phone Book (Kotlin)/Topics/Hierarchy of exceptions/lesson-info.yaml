@@ -1,0 +1,9 @@
+content:
+  - Theory
+  - Handling division by zero error
+  - "Catch me if you can, Exception edition"
+  - Handling string conversion errors in user input
+  - Errors and exceptions
+  - NumberFormat
+  - RuntimeException
+  - IndexOutOfBoundsException

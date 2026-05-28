@@ -1,0 +1,14 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "{4=[anne, dany], 7=[dimitry, michael], 5=[alice]}"
+  - text: "{a=[anne, alice],  d=[dany, dimitry],  m=[michael]}"
+  - text: "{4=8, 7=14, 5= 5}"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/23351#comment
+status: Solved
+record: -1
+local_check: false

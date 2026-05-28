@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: Nothing
+  - text: Any?
+  - text: Unit
+  - text: Number
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/9692#comment
+status: Solved
+record: -1
+local_check: false

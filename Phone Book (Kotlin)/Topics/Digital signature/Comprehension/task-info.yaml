@@ -1,0 +1,21 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: "Confidentiality: It enables secure encryption and decryption of data, protecting\
+    \ the confidentiality of information."
+  - text: "Non-repudiation: The sender cannot deny the authenticity of the message or\
+    \ document they have sent, as the digital signature is unique to them and the\
+    \ specific document."
+  - text: "Integrity: Digital signatures ensure that the message or document has not\
+    \ been altered during transmission. If any changes are made, the signature will\
+    \ not match, indicating that the message or document has been tampered with."
+  - text: "Authentication: Digital signatures authenticate the source of the message\
+    \ or document, confirming that it comes from a specific sender."
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/36617#comment
+status: Solved
+record: -1
+local_check: false

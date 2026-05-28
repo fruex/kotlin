@@ -1,0 +1,25 @@
+type: table
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/13752#comment
+status: Solved
+record: -1
+rows:
+  - Runs suspending code from non-suspend code
+  - Finishes immediately
+  - Waits until the suspending code finishes
+  - Receives a suspending function as an argument
+columns:
+  - runBlocking
+  - launch
+selected:
+  - - false
+    - false
+  - - false
+    - false
+  - - false
+    - false
+  - - false
+    - false

@@ -1,0 +1,11 @@
+type: edu
+files:
+  - name: src/parking/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/ParkingTest.kt
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/6601#comment
+status: Solved
+record: 4

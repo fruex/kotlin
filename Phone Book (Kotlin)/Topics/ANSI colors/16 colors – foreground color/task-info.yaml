@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "\\u001b[36m"
+  - text: "\\u001b[0m"
+  - text: "\\u001b[38;5;232m"
+  - text: \u001b46m
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/18195#comment
+status: Solved
+record: -1
+local_check: false

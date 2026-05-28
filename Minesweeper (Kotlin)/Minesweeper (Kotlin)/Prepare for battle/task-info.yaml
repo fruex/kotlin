@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/minesweeper/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/MinesweeperTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/7689#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 23 Jan 2025 20:19:50 UTC"
+record: 4

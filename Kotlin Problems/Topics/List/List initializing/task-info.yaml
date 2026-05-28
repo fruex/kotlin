@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: val list = emptyList()
+  - text: "val list = listOf(&quot;Day&quot;, &quot;and&quot;, &quot;night&quot;)"
+  - text: "val list = listOf&lt;String&gt;(&quot;A&quot;, &quot;B&quot;, &quot;C&quot;)"
+  - text: "val list = List(1, 2, 3, 4, 5)"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/10732#comment
+status: Solved
+record: -1
+local_check: false

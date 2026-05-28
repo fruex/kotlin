@@ -1,0 +1,26 @@
+type: matching
+captions:
+  - chunked()
+  - drop()
+  - take()
+  - windowed()
+  - slice()
+options:
+  - Returns a collection without the first n elements
+  - Returns a list of the collection elements with given indices
+  - Returns a list of "snapshots" of the window of the given size
+  - Returns a collection with the first n elements
+  - Returns a list or lists of items with the length defined by the argument
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/24370#comment
+status: Solved
+record: -1
+ordering:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4

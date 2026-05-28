@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: The public key is used to sign and verify .
+  - text: You use the private key to sign and the public key to verify.
+  - text: You use the public key to sign and the private key to verify.
+  - text: The private key is used to sign and verify .
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/36619#comment
+status: Solved
+record: -1
+local_check: false

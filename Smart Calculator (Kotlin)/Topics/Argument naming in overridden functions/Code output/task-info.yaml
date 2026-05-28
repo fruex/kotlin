@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: "A: arg1 = 5"
+  - text: Nothing
+  - text: "B: arg2 = 5"
+  - text: Compilation error
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/28896#comment
+status: Solved
+record: -1
+local_check: false

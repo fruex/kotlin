@@ -1,0 +1,22 @@
+content:
+  - String templates
+  - Type conversion
+  - Grouping collections
+  - Type system
+  - Companion object
+  - Image blending
+  - ANSI colors
+  - Coroutine builders  overview
+  - Channels
+  - Base64
+  - Digital signature
+  - Errors in programs
+  - Hierarchy of exceptions
+  - Loops  repeat statement
+  - While loops
+  - Try-catch statement
+  - The try-catch-finally statement
+  - String arrays
+  - Iterators
+  - Ordering elements in collection
+  - Characters. Char type

@@ -1,0 +1,20 @@
+type: remote_edu
+files:
+  - name: src/cinema/Cinema.kt
+    visible: true
+    learner_created: false
+  - name: test/CinemaTests.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/50575#comment
+check_profile: hyperskill_java
+status: Failed
+feedback:
+  message: |-
+    Compilation error
+
+    src/cinema/Cinema.kt:9:28: error: unresolved reference 'times' for operator '*'.
+        val totalIncome = rows * seats * 10
+                               ^
+  time: "Thu, 23 Jan 2025 09:12:16 UTC"
+record: 1

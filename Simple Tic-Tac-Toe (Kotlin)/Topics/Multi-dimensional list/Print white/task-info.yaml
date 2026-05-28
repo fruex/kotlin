@@ -1,0 +1,20 @@
+type: sorting
+options:
+  - "testList[0][4]"
+  - "testList[4][0]"
+  - "testList[3][2]"
+  - "testList[1][0]"
+  - "testList[1][1]"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/19540#comment
+status: Solved
+record: -1
+ordering:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4

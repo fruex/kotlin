@@ -1,0 +1,12 @@
+type: code
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/23355#comment
+status: Solved
+feedback:
+  message: <html>Correct solution</html>
+  time: "Sat, 08 Mar 2025 10:27:45 UTC"
+record: -1
+submission_language: kotlin

@@ -1,0 +1,12 @@
+type: hyperskill
+title: Kotlin Problems
+language: English
+summary: All problems in Kotlin programming language that can't be opened together
+  with currently selected Hyperskill project.
+programming_language: Kotlin
+content:
+  - Topics
+additional_files:
+  - name: gradle/wrapper/gradle-wrapper.properties
+mode: Study
+yaml_version: 5

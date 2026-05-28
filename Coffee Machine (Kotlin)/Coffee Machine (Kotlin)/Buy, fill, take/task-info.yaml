@@ -1,0 +1,15 @@
+type: edu
+custom_name: "Buy, fill, take!"
+files:
+  - name: src/machine/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/CoffeeMachineTest.java
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/5662#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 22 Jan 2025 08:02:40 UTC"
+record: 4

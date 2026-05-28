@@ -1,0 +1,9 @@
+type: unsupported
+custom_name: "Grocery Gap: Tallying Sold-Out Stock"
+files:
+  - name: src/Main.kt
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/44219#comment
+status: Solved
+record: -1
